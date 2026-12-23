@@ -1,0 +1,14 @@
+rtl/common/axi_fwft_fifo.sv
+rtl/common/axi_skid_slice.sv
+rtl/master/axi_wr_scoreboard.sv
+rtl/master/axi_read_rob.sv
+rtl/master/axi4_wr_core.sv
+rtl/master/axi4_rd_core.sv
+rtl/master/axi_burst_splitter.sv
+rtl/master/axi_byte_realigner.sv
+rtl/master/axi_rd_byte_realigner.sv
+rtl/master/axi_macro_done_merger.sv
+rtl/master/axi_sys_guard.sv
+rtl/master/axi_dma_frontend.sv
+rtl/master/axi4_skid_stage.sv
+rtl/master/axi4_master_top.sv

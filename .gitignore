@@ -1,0 +1,36 @@
+# Simulation & Verilator / EDA build artifacts
+obj_dir/
+build/
+work/
+csrc/
+simv*
+*.daidir/
+ucli.key
+vc_hdrs.h
+
+# Waveforms & logs
+*.vcd
+*.fst
+*.fsdb
+*.vpd
+*.wlf
+*.ghw
+*.log
+*.jou
+*.pb
+*.str
+*.dmp
+transcript
+novas.*
+verdiLog/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+__pycache__/
+*.pyc
