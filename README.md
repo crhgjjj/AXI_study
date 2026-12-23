@@ -65,7 +65,8 @@ axi4_progressive_design/
 ├── docs/
 │   ├── 00_axi4_feature_plan.md       # 20 项原子 Feature 全景表与 5 阶段 Master/Slave 清单
 │   ├── 01_axi_master_arch.html       # ★ 交互式微架构 ↔ RTL 双向对照工作台 (浏览器直接离线打开)
-│   └── 01_axi_master_arch.md         # Master 架构图与机制速查笔记
+│   ├── 01_axi_master_arch.md         # Master 架构图与机制速查笔记
+│   └── 02_refinement_roadmap.md      # Master 深度复盘与微架构进阶打磨指南
 ├── filelist/
 │   ├── master_p1.f                   # Phase 1 文件列表
 │   ├── master_p2.f                   # Phase 2 文件列表
